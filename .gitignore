@@ -4,3 +4,86 @@
 __pycache__/
 *.py[cod]
 .venv/
+
+# Local environments and caches
+.env
+.env.*
+!.env.example
+.venv/
+venv/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+node_modules/
+
+# Additional generated-data directories
+/data/
+/datasets/
+/downloads/
+/models/
+/embeddings/
+/indexes/
+/cache/
+/outputs/
+/runs/
+/checkpoints/
+
+# Model weights and numerical arrays
+*.gguf
+*.safetensors
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.npy
+*.npz
+
+# Vector indexes and local databases
+*.faiss
+*.index
+*.hnsw
+*.sqlite
+*.sqlite3
+*.db
+*.db-wal
+*.db-shm
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+
+# Generated columnar datasets
+*.parquet
+*.arrow
+
+# Downloaded archives and saved web pages
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.7z
+*.mhtml
+*.mht
+
+# Audio, video, and Blender assets
+*.mp3
+*.m4a
+*.wav
+*.flac
+*.ogg
+*.mp4
+*.mkv
+*.webm
+*.blend
+*.blend1
+
+# Temporary files and local terminal captures
+*.log
+*.tmp
+*.swp
+*.swo
+/screenshot*.txt
+.DS_Store
+Thumbs.db
