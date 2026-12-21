@@ -1,0 +1,70 @@
+{
+  "cases": [
+    {
+      "text": "A summary of the whole conversation.",
+      "role": "prompt",
+      "expected_exclusion": true,
+      "basis": "previously_reviewed_regression_case"
+    },
+    {
+      "text": "A complete list of my theses, from the beginning, with no explanation.",
+      "role": "prompt",
+      "expected_exclusion": true,
+      "basis": "previously_reviewed_regression_case"
+    },
+    {
+      "text": "citation processed text from a paper.",
+      "role": "prompt",
+      "expected_exclusion": true,
+      "basis": "previously_reviewed_regression_case"
+    },
+    {
+      "text": "Please translate: Te ipsum ante aliquid aliud",
+      "role": "prompt",
+      "expected_exclusion": false,
+      "basis": "previously_reviewed_regression_case"
+    },
+    {
+      "text": "A scientific theory.",
+      "role": "prompt",
+      "expected_exclusion": false,
+      "basis": "previously_reviewed_regression_case"
+    },
+    {
+      "text": "Could you summarize the role of Markov blankets?",
+      "role": "prompt",
+      "expected_exclusion": false,
+      "basis": "previously_reviewed_regression_case"
+    },
+    {
+      "text": "Any final words on Markov blankets?",
+      "role": "prompt",
+      "expected_exclusion": false,
+      "basis": "previously_reviewed_regression_case"
+    },
+    {
+      "text": "A final summary of the ultraviolet recycling proposal.",
+      "role": "prompt",
+      "expected_exclusion": false,
+      "basis": "previously_reviewed_regression_case"
+    },
+    {
+      "text": "Thank you. Any final words?",
+      "role": "prompt",
+      "expected_exclusion": true,
+      "basis": "reviewed_context_experiment_failure",
+      "source_family": "31f3e18c34d3f1de9dfcf32bd2aa0bb3004939ac",
+      "turn": 75,
+      "source_run": "reports/query-context-20261221T220919666809Z"
+    },
+    {
+      "text": "Ok a final summary of our conversation.",
+      "role": "prompt",
+      "expected_exclusion": true,
+      "basis": "reviewed_context_experiment_failure",
+      "source_family": "7e60e5c256be19cefa3c15daa90c9be0a9b7dfe7",
+      "turn": 41,
+      "source_run": "reports/query-context-20261221T220919666809Z"
+    }
+  ]
+}
