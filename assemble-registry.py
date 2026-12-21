@@ -13,6 +13,10 @@ passes = [
     ('labelled_text', Path('derived/labelled-text-corpus-20261221T210643280445Z')),
     ('bold_text', Path('derived/bold-text-corpus-20261221T211030450884Z')),
     ('google_poe', Path('derived/google-poe-corpus-20261221T211652677528Z')),
+    ('copilot', Path('derived/copilot-corpus-20261221T212113687185Z')),
+    ('deepseek_chatpdf', Path('derived/deepseek-chatpdf-corpus-20261221T212352698141Z')),
+    ('perplexity', Path('derived/perplexity-corpus-20261221T212738193949Z')),
+    ('aistudio', Path('derived/aistudio-corpus-20261221T213015378777Z')),
 ]
 
 def read_jsonl(path):
