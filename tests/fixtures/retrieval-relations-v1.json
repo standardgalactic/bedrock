@@ -1,0 +1,173 @@
+{
+  "parent_run": "reports/semantic-pilot-v2-20261221T215000097477Z",
+  "cases": [
+    {
+      "probe_id": "material_design",
+      "probe": {
+        "role": "prompt",
+        "turn": 27,
+        "part": 1,
+        "turn_review_flags": [],
+        "text": "Ok well I want to weave a pattern into the paper with various crossing ultraviolet threads that gives the composition of the paper and ink, to aid in sorting for recycling. For example it could differentiate between edible inks and papers versus non-edible ones",
+        "normalized_segment_span": [
+          0,
+          261
+        ],
+        "embedding_key": "7254b9b33e6f87635bee9491a657fa51155fb6fb35f98488fb1f738243715f60",
+        "source_family": "7f4ab2056482179d960aff011f1dfbf0eba850bb",
+        "title": "Palimpsest Versioning",
+        "sources": [
+          "stack/Palimpsest Versioning.mhtml"
+        ]
+      },
+      "target": {
+        "role": "prompt",
+        "turn": 11,
+        "part": 1,
+        "turn_review_flags": [],
+        "text": "citation processed text from a paper.",
+        "normalized_segment_span": [
+          1991,
+          2028
+        ],
+        "embedding_key": "f2f17705856ca5391778bbae2f32eace9afe22e8af22b31d06dc864f91fafa32",
+        "source_family": "f603e6170f1e7f1128dc0dd682495c6a055d7cf1",
+        "title": "Galactica Language Model Science",
+        "sources": [
+          "stack/Galactica Language Model Science.mhtml"
+        ],
+        "score": 0.6987567843994634,
+        "exact_text_match": false,
+        "relevance_review": null
+      },
+      "reviewed_relation": "unsupported_association",
+      "basis": "inspection_of_saved_excerpts"
+    },
+    {
+      "probe_id": "emotion_and_philosophy",
+      "probe": {
+        "role": "response",
+        "turn": 40,
+        "part": 1,
+        "turn_review_flags": [],
+        "text": "beliefs, not just what society tells us is right. Jacques Ellul: Precisely. It's a delicate balance, but it's worth striving for. Theseus: (smiling) Thank you for your insights, Jacques. This has been a valuable lesson for all of us. Jacques Ellul: My pleasure, my friends. I'm glad I could contribute to your growth and understanding. (All the mice nod in agreement as the play comes to an end) End",
+        "normalized_segment_span": [
+          1587,
+          1986
+        ],
+        "embedding_key": "3716c3bdbb84a23ac43b8f980a17e4238e6bd313a092d7c2ae23728a19869162",
+        "source_family": "7adc8f567dd6c55d31ad3076a061ee1b412aa4fd",
+        "title": "Latin Translation Requested",
+        "sources": [
+          "stack/Latin Translation Requested.mhtml"
+        ]
+      },
+      "target": {
+        "role": "prompt",
+        "turn": 51,
+        "part": 1,
+        "turn_review_flags": [],
+        "text": "A summary of the whole conversation.",
+        "normalized_segment_span": [
+          0,
+          36
+        ],
+        "embedding_key": "5e5244292ad258b9bc6c15ee7cbb7acff7865a380e7ceff5384f1314148dd2b5",
+        "source_family": "5284edbfd4461e2d3f36b4fb26f586ce6a3353cf",
+        "title": "Morphogenetic Frameworks",
+        "sources": [
+          "stack/Morphogenetic Frameworks.mhtml"
+        ],
+        "score": 0.7128962117402428,
+        "exact_text_match": false,
+        "relevance_review": null
+      },
+      "reviewed_relation": "unsupported_association",
+      "basis": "inspection_of_saved_excerpts"
+    },
+    {
+      "probe_id": "poetry_and_myth",
+      "probe": {
+        "role": "prompt",
+        "turn": 1,
+        "part": 1,
+        "turn_review_flags": [],
+        "text": "See if you can translate into modem English or explain it. Orpheus' Echoes of the Lost Oft in the stille of the day, He gan to wandre forth to stray, And caste his eyen on the stone That was y-set in the hille's cone, And knewe the wonder that ther bide, Thanne sagh he there, as in a tide, A wonder geste, as him leste Of alle the folk that he sagh there He sagh noght oon that did him care But al",
+        "normalized_segment_span": [
+          0,
+          398
+        ],
+        "embedding_key": "1b244d612145c47a69f255ae7cedf4131885ef3b375aa773baccb65bab5b1274",
+        "source_family": "2d469f9e310ab01e3a8b1278558f9227fd2cde45",
+        "title": "Orpheus Mythical Lost Wonder",
+        "sources": [
+          "stack/Orpheus Mythical Lost Wonder.mhtml"
+        ]
+      },
+      "target": {
+        "role": "prompt",
+        "turn": 1,
+        "part": 1,
+        "turn_review_flags": [],
+        "text": "Could you translate this again for me?'Oft in the stille of the day, He gan to wandre forth to stray, And caste his eyen on the stone That was y-set in the hille's cone, And knewe the wonder that ther bide, Thanne sagh he there, as in a tide, A wonder geste, as him leste Of alle the folk that he sagh there He sagh noght oon that did him care But al was lost that he hadde y-knowe And he was to",
+        "normalized_segment_span": [
+          0,
+          395
+        ],
+        "embedding_key": "652ea29446b36baa4bec12834bdbdcd6ae74a6e49d3c5090250e506fbdcc155f",
+        "source_family": "904bc773fb9dcd9794396e1e5d893371de68aff1",
+        "title": "Translate Old English Poem",
+        "sources": [
+          "stack/Translate Old English Poem.mhtml"
+        ],
+        "score": 0.9145392976524076,
+        "exact_text_match": false,
+        "relevance_review": null
+      },
+      "reviewed_relation": "textual_reuse",
+      "basis": "inspection_of_saved_excerpts"
+    },
+    {
+      "probe_id": "emotion_and_philosophy",
+      "probe": {
+        "role": "response",
+        "turn": 40,
+        "part": 1,
+        "turn_review_flags": [],
+        "text": "beliefs, not just what society tells us is right. Jacques Ellul: Precisely. It's a delicate balance, but it's worth striving for. Theseus: (smiling) Thank you for your insights, Jacques. This has been a valuable lesson for all of us. Jacques Ellul: My pleasure, my friends. I'm glad I could contribute to your growth and understanding. (All the mice nod in agreement as the play comes to an end) End",
+        "normalized_segment_span": [
+          1587,
+          1986
+        ],
+        "embedding_key": "3716c3bdbb84a23ac43b8f980a17e4238e6bd313a092d7c2ae23728a19869162",
+        "source_family": "7adc8f567dd6c55d31ad3076a061ee1b412aa4fd",
+        "title": "Latin Translation Requested",
+        "sources": [
+          "stack/Latin Translation Requested.mhtml"
+        ]
+      },
+      "target": {
+        "role": "response",
+        "turn": 18,
+        "part": 1,
+        "turn_review_flags": [],
+        "text": "Jacques Ellul's \"The Technological Society\" is a seminal work in the philosophy of technology. Published in 1954, it presents a comprehensive critique of modern society's ever-increasing dependence on technology. Ellul argues that technology, or \"technique\" as he calls it, has become autonomous and is evolving independently of human control. He suggests that it has pervaded every aspect of human",
+        "normalized_segment_span": [
+          0,
+          398
+        ],
+        "embedding_key": "b57ca9d95bb09fff1084eb516d861bfd960dfa84e3ae8f24a1543912ff94e377",
+        "source_family": "7e60e5c256be19cefa3c15daa90c9be0a9b7dfe7",
+        "title": "Orwellian Numbers",
+        "sources": [
+          "stack/Orwellian Numbers.mhtml"
+        ],
+        "score": 0.7663461737648938,
+        "exact_text_match": false,
+        "relevance_review": null
+      },
+      "reviewed_relation": "shared_named_reference",
+      "basis": "inspection_of_saved_excerpts"
+    }
+  ]
+}
