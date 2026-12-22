@@ -1,0 +1,29 @@
+{
+  "reviewer": "assistant",
+  "status": "provisional",
+  "scope": "displayed_opening_previews",
+  "input_report": "reports/neighbour-model-comparison-8f5a6a712df011c13603015d-90bb0667af068937dfcc0509/blind-review.json",
+  "input_sha256": "cb7537f3c8fc342b262204338593901acf87fe361b26565e00365bd7bed62dd0",
+  "judgements": {
+    "1": {
+      "choice": "B",
+      "confidence": "tentative",
+      "reason": "Closer visible connection to entropy, energy, and self-organization."
+    },
+    "2": {
+      "choice": "A",
+      "confidence": "clear",
+      "reason": "Byobu sessions and shortcuts match the query more directly."
+    },
+    "3": {
+      "choice": "insufficient_evidence"
+    },
+    "4": {
+      "choice": "insufficient_evidence"
+    },
+    "5": {
+      "choice": "insufficient_evidence"
+    }
+  },
+  "limitation": "Selected disagreements; not an accuracy estimate."
+}
