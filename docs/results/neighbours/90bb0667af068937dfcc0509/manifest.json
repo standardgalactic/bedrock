@@ -1,0 +1,24 @@
+{
+  "version": "prompt-neighbours-v2",
+  "registry": "derived/corpus-registry-20261221T213045828902Z/registry.jsonl",
+  "registry_sha256": "6fd9852f6849e884473a450aa4fc8855635c018e8143d1c3a9b9e1176e194d7a",
+  "groups": "reports/conversation-groups-20261222T001519368480Z/groups.jsonl",
+  "groups_sha256": "6b71fc0f108ee70fb71a85e0ca5a2b392fe96b62c224674730896badc98f3433",
+  "inventory_sha256": "ca0d126a684a4c7dd4f90fcb9df6fa18f66c7663c0df1ad58be393f24e6a8e9e",
+  "models": {
+    "all-minilm:22m": {
+      "digest": "1b226e2802dbb772b5fc32a58f103ca1804ef7501331012de126ab22f67475ef",
+      "prefix": ""
+    }
+  },
+  "max_chars": 0,
+  "chunk_bytes": 384,
+  "batch": 32,
+  "k": 10,
+  "numpy_version": "2.3.5",
+  "deduplication": "case_preserving_whitespace_normalized_segment",
+  "pooling": "character_weighted_mean_of_unit_chunk_vectors_then_unit",
+  "selection": "full_text_sha256_order_then_limit",
+  "exclusion": "any_shared_occurrence_conversation_or_fallback_blob",
+  "limitation": "Neighbour overlap measures model agreement, not relevance. Prefixes are configured experimental inputs, not verified optimal task settings. Unresolved body segments remain separate."
+}

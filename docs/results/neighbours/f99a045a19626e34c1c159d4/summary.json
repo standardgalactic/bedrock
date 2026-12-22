@@ -1,0 +1,12 @@
+{
+  "run_id": "f99a045a19626e34c1c159d4",
+  "prompts": 500,
+  "models": {
+    "nomic-embed-text:latest": {
+      "dimensions": 768,
+      "seconds_including_cache_reads": 121.19,
+      "file": "nomic-embed-text_latest-10886753.jsonl"
+    }
+  },
+  "shared_neighbour_fraction": {}
+}

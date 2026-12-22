@@ -1,0 +1,26 @@
+{
+  "run_id": "458afbdda3b4086a47f0d126",
+  "prompts": 500,
+  "models": {
+    "granite-embedding:278m": {
+      "dimensions": 768,
+      "seconds_including_cache_reads": 346.73,
+      "file": "granite-embedding_278m-7566d7fe.jsonl"
+    },
+    "embeddinggemma:300m": {
+      "dimensions": 768,
+      "seconds_including_cache_reads": 297.22,
+      "file": "embeddinggemma_300m-4120b65b.jsonl"
+    },
+    "nomic-embed-text-v2-moe:latest": {
+      "dimensions": 768,
+      "seconds_including_cache_reads": 345.72,
+      "file": "nomic-embed-text-v2-moe_latest-0f8f47f9.jsonl"
+    }
+  },
+  "shared_neighbour_fraction": {
+    "granite-embedding:278m | embeddinggemma:300m": 0.3686,
+    "granite-embedding:278m | nomic-embed-text-v2-moe:latest": 0.4338,
+    "embeddinggemma:300m | nomic-embed-text-v2-moe:latest": 0.439
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "run_id": "8f5a6a712df011c13603015d",
+  "prompts": 500,
+  "models": {
+    "granite-embedding:30m": {
+      "dimensions": 384,
+      "seconds_including_cache_reads": 138.49,
+      "file": "granite-embedding_30m-9ddfa62f.jsonl"
+    }
+  },
+  "shared_neighbour_fraction": {}
+}

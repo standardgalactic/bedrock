@@ -1,0 +1,12 @@
+{
+  "run_id": "90bb0667af068937dfcc0509",
+  "prompts": 500,
+  "models": {
+    "all-minilm:22m": {
+      "dimensions": 384,
+      "seconds_including_cache_reads": 107.66,
+      "file": "all-minilm_22m-563ba18a.jsonl"
+    }
+  },
+  "shared_neighbour_fraction": {}
+}

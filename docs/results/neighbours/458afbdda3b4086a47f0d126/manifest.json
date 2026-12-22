@@ -1,0 +1,32 @@
+{
+  "version": "prompt-neighbours-v2",
+  "registry": "derived/corpus-registry-20261221T213045828902Z/registry.jsonl",
+  "registry_sha256": "6fd9852f6849e884473a450aa4fc8855635c018e8143d1c3a9b9e1176e194d7a",
+  "groups": "reports/conversation-groups-20261222T001519368480Z/groups.jsonl",
+  "groups_sha256": "6b71fc0f108ee70fb71a85e0ca5a2b392fe96b62c224674730896badc98f3433",
+  "inventory_sha256": "ca0d126a684a4c7dd4f90fcb9df6fa18f66c7663c0df1ad58be393f24e6a8e9e",
+  "models": {
+    "granite-embedding:278m": {
+      "digest": "1a37926bf842899cbf90583e3932f3820548716d9d07661ba622199ffe95c552",
+      "prefix": ""
+    },
+    "embeddinggemma:300m": {
+      "digest": "85462619ee721b466c5927d109d4cb765861907d5417b9109caebc4e614679f1",
+      "prefix": "title: none | text: "
+    },
+    "nomic-embed-text-v2-moe:latest": {
+      "digest": "ff9c2f10ef5e3722623a1b396e1e04efc27a93112c83e9b7b7b9ca1d05620965",
+      "prefix": "search_document: "
+    }
+  },
+  "max_chars": 0,
+  "chunk_bytes": 384,
+  "batch": 32,
+  "k": 10,
+  "numpy_version": "2.3.5",
+  "deduplication": "case_preserving_whitespace_normalized_segment",
+  "pooling": "character_weighted_mean_of_unit_chunk_vectors_then_unit",
+  "selection": "full_text_sha256_order_then_limit",
+  "exclusion": "any_shared_occurrence_conversation_or_fallback_blob",
+  "limitation": "Neighbour overlap measures model agreement, not relevance. Prefixes are configured experimental inputs, not verified optimal task settings. Unresolved body segments remain separate."
+}
