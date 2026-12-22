@@ -134,6 +134,9 @@ for source in sources:
         "selected_pass": extraction["selected_pass"] if extraction else None,
     })
 
+from title_overrides import apply_title_overrides
+catalog = apply_title_overrides(catalog)
+
 if len(catalog) != len({r["source"] for r in catalog}):
     raise SystemExit("Duplicate source paths in acquisition manifest.")
 if set(covered) - {r["source"] for r in catalog}:
