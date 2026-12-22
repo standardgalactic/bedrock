@@ -181,3 +181,14 @@ boundaries remain explicit rather than receiving invented content.
 The current results support corpus recovery and exploratory retrieval.
 Sentiment analysis, geometric placement, and tracing connections to later
 projects remain research directions rather than validated findings.
+
+## Reviewed topic browsing
+
+The first reviewed topic page is
+[Constructed languages](docs/topics/constructed-languages.md).
+It preserves original document titles while grouping relevant passages
+under a broader subject category.
+
+[Lightweight categorization experiments](docs/experiments/lightweight-categorization.md)
+document activity-classification failures, topic-retrieval comparisons,
+and the limits of automatic category assignment.

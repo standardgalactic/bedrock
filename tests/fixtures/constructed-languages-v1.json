@@ -1,0 +1,57 @@
+{
+  "category": "constructed_languages",
+  "description": "Design, rationale, grammar, vocabulary, translation, and use of deliberately constructed human languages.",
+  "scope": "passage_relevance",
+  "boundary": "Natural-language discussion, programming languages, generic language-model discussion, and incidental or denied mentions do not alone establish membership.",
+  "evaluation_status": "Selected development examples, not held-out evaluation.",
+  "cases": [
+    {
+      "source": "stack/Zero-Yield Xerography.mhtml",
+      "source_family": "e1fa2476469e34dc2e5f7a3a7e27f3221c83cfe8",
+      "turn": 17,
+      "part": 1,
+      "role": "prompt",
+      "text": "It's a sample of a constructed language I am working on called Ankyran Nuspeak, I will give a translation, but you can guess if any part is legible.",
+      "text_sha256": "545cd5d29b03b45a637a3e878b6100688c695cfffa897ee778742a358ecb47bd",
+      "relevant": true,
+      "rationale": "Explicitly introduces a constructed language being developed.",
+      "review_status": "assistant_reviewed_provisional"
+    },
+    {
+      "source": "stack/Introduction to Lojban.mhtml",
+      "source_family": "6bf916c7a859d6d62c75bad2df88ef2c78866b21",
+      "turn": 15,
+      "part": 1,
+      "role": "prompt",
+      "text": "And what was the rational behind the languages lojban loglan interlingua and the like",
+      "text_sha256": "01ac9ee9533e87ef1b0d9d8e5b9958a226443ff148d372d719e13796d193373a",
+      "relevant": true,
+      "rationale": "Asks about the rationale behind several constructed languages.",
+      "review_status": "assistant_reviewed_provisional"
+    },
+    {
+      "source": "stack/Lambiscopolix Whispers.mhtml",
+      "source_family": "a2d441f94db1d1385c3edc7faaa3badba57044e5",
+      "turn": 1,
+      "part": 1,
+      "role": "prompt",
+      "text": "A poem in Ankyran Nuspeak",
+      "text_sha256": "d83552f1e905b491d9d5a5c5c1c0bccfcdad1c870fade91837a583e23a7b03ba",
+      "relevant": true,
+      "rationale": "Requests a poem in a named constructed language.",
+      "review_status": "assistant_reviewed_provisional"
+    },
+    {
+      "source": "stack/Model tests reasoning effectiveness.mhtml",
+      "source_family": "aedc19cf405e3be1e538ef751285f76e46769408",
+      "turn": 113,
+      "part": 1,
+      "role": "prompt",
+      "text": "Come on, we did not discuss Esperanto, we were discussing bayes' nets and chain of thought reasoning then Schmidhuber's ideas.",
+      "text_sha256": "9e6967a373efbdfa692ac9fe66999050db0eccddefc57438d7ea7f72adb34007",
+      "relevant": false,
+      "rationale": "Mentions Esperanto to deny that it was the discussion topic.",
+      "review_status": "assistant_reviewed_provisional"
+    }
+  ]
+}
