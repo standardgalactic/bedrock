@@ -192,3 +192,7 @@ under a broader subject category.
 [Lightweight categorization experiments](docs/experiments/lightweight-categorization.md)
 document activity-classification failures, topic-retrieval comparisons,
 and the limits of automatic category assignment.
+
+The [six-model prompt-neighbour pilot](docs/experiments/six-model-neighbours.md)
+compares local embedding configurations on 500 prompt segments, including
+runtime, neighbour concentration, and an eight-query relevance review.
