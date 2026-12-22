@@ -98,8 +98,23 @@ for row in sorted(matches, key=lambda item: item["id"]):
     occurrence[row["id"]] = counts[base]
     counts[base] += 1
 
+alternate_exports = set()
+preference_file = Path("reviews/export-preferences.jsonl")
+if preference_file.exists():
+    with preference_file.open(encoding="utf-8") as stream:
+        for line in stream:
+            if line.strip():
+                event = json.loads(line)
+                if event.get("decision") == "prefer_structured_export":
+                    alternate_exports.add(event["alternate_source_family"])
+
 groups = {}
 for row in matches:
+    if (
+        not args.all_exports
+        and row["source_family"] in alternate_exports
+    ):
+        continue
     text = re.sub(r"\s+", " ", row["text"]).strip()
     if args.all_exports:
         key = ("individual", row["id"])
