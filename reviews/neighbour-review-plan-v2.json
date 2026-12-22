@@ -1,0 +1,32 @@
+{
+  "seed": "bedrock-neighbour-review-v2",
+  "query_ids": [
+    439,
+    455,
+    260,
+    470,
+    281,
+    249,
+    422,
+    473
+  ],
+  "excluded_previously_reviewed_queries": [
+    0,
+    117,
+    243,
+    368,
+    498
+  ],
+  "runs": {
+    "granite": "8f5a6a712df011c13603015d",
+    "minilm": "90bb0667af068937dfcc0509"
+  },
+  "selection": "hash-ranked query identities, before inspecting candidate text",
+  "ratings": {
+    "0": "No supported substantive connection",
+    "1": "Broad subject overlap",
+    "2": "Specific useful connection",
+    "uncertain": "Insufficient evidence"
+  },
+  "scope": "Full-text relevance review of selected queries from the existing 500-prompt pilot; not a new corpus or factual-accuracy assessment."
+}
