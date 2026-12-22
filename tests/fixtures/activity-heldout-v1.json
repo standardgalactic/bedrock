@@ -1,0 +1,179 @@
+{
+  "status": "assistant_reviewed_provisional_before_predictions",
+  "sample": "reports/activity-heldout-sample-20261222T010220865309Z/sample.json",
+  "sample_sha256": "53be5c8293a97c36b9cd8644c9ce716c48bc8ed6646600332def82bb480bbfdf",
+  "note": "Fresh-source development evaluation. Some cases have multiple acceptable labels. Not independently human-adjudicated.",
+  "cases": [
+    {
+      "sample_id": "C001",
+      "source_family": "0082fb44274fb9df399a069f48352f3f43d26f95",
+      "sources": [
+        "stack/Unpredictable Human Behavior.mhtml"
+      ],
+      "turn": 77,
+      "part": 1,
+      "visible_text": "Thank you. Some of your code didn't show up, but I get your point.",
+      "visible_text_sha256": "f66afdf043c4d13455d33bdfd3c54de70bc885a1796160e168673c04e5b4883c",
+      "accepted_activities": [
+        "interaction_management",
+        "evaluation"
+      ]
+    },
+    {
+      "sample_id": "C002",
+      "source_family": "84f6c5db005084b76d407b3ba85c12564358fe84",
+      "sources": [
+        "stack/Mathematical Spaces Catalogue.mhtml"
+      ],
+      "turn": 59,
+      "part": 1,
+      "visible_text": "And Αἰτία",
+      "visible_text_sha256": "7bf37a2fe85394035fc4ac30fd0dc62fc84c477b197f2fb62fb9fe29be13a908",
+      "accepted_activities": [
+        "uncertain"
+      ]
+    },
+    {
+      "sample_id": "C003",
+      "source_family": "710c331046ef39f6d8f17a4e3134cea0ec26b6e9",
+      "sources": [
+        "stack/Relaxation in Disordered Interacting Systems.mhtml"
+      ],
+      "turn": 49,
+      "part": 1,
+      "visible_text": "🤖 Ah, I see you're interested in learning more about the animals hunted by early humans! The glyptodont and giant sloth were indeed two animals that early humans may have hunted for food.\n\n🐢 The glyptodont was a large, armored mammal that lived during the Pleistocene epoch. It looked like a cross between an armadillo and a turtle and could grow up to 4 meters (13 feet) in length! These animals would have provided a lot of meat and would have been hunted by early humans for food.\n\n🦥 The giant sloth was another large mammal that lived during the Pleistocene epoch. These sloths could grow up to 6 meters (20 feet) in length and weighed as much as an elephant! They were herbivores and would have been hunted by early humans for their meat.\n\n🌍 While these animals are now extinct, it's fascinating to think about how early humans would have interacted with them and how they would have used them for food and other resources.",
+      "visible_text_sha256": "e0de73be279d83ca15a5ed256b12111285fa5bc877588e494c86311a3bcbdefd",
+      "accepted_activities": [
+        "exposition"
+      ]
+    },
+    {
+      "sample_id": "C004",
+      "source_family": "220f5b8417d6a775bcb3aa57d5186ad284f1440f",
+      "sources": [
+        "stack/Chromogravity spacecraft density.mhtml"
+      ],
+      "turn": 55,
+      "part": 1,
+      "visible_text": "Ok I like it I will just keep working on it how can we do a couple more layers on the cladogram",
+      "visible_text_sha256": "469bc38168e1e5a6c366494321547cc8457e436104548b781330c8ee2392dc8e",
+      "accepted_activities": [
+        "information_request",
+        "revision_request"
+      ]
+    },
+    {
+      "sample_id": "C005",
+      "source_family": "4bcba4a4fdbcb516ef3b908241e6e5976f12f60f",
+      "sources": [
+        "stack/Representation Theory.mhtml"
+      ],
+      "turn": 295,
+      "part": 1,
+      "visible_text": "Head, MIT Computational Biology Group\nAssociate Member, Broad Institute of MIT and Harvard\nPrincipal Investigator, Computer Science and Artificial Intelligence Lab\nStata Center - 32D.524 - 617.253.2419 (contact)\n\nAwards:\n- US Presidential Early Career Award (PECASE)\n- Alfred P. Sloan Foundation Award\n- National Science Foundation CAREER Award\n- AIT Niki Award for Science and Engineering\n- Technology Review TR35 Top Young Innovators\n- Ruth and Joel Spira Teaching Award\n- MIT Sprowls Award for Best PhD Thesis in Computer Science\nOur group at MIT aims to further our understanding of the human genome by computational integration of large-scale functional and comparative genomics datasets. (1) We use comparative genomics of multiple related species to recognize evolutionary signatures of protein-coding genes, RNA structures, microRNAs, regulatory motifs, and individual regulatory elements. (2) We use combinations of epigenetic modifications to define chromatin states associated with distinct functions, including promoter, enhancer, transcribed, and repressed regions, each with distinct functional properties. (3) We use dynamics of functional elements across many cell types to link regulatory regions to their target genes, predict activators and repressors, and cell type specific regulatory action. (4) We combine these evolutionary, chromatin, and activity signatures to dramatically expand the annotation of the non-coding genome, elucidate the regulatory circuitry of the human and fly genomes, and to revisit previously uncharacterized disease-associated variants, providing mechan\n[INTERVENING TEXT OMITTED]\natistically informed gene-tree error correction using a species tree\nRangerDTL\t-\tDuplication, Horizontal Transfer and Loss reconciliation modeling\nUndergrad/Grad research\nPhD Thesis\t-\tReceived Sprowls award for best PhD thesis in CS\nMasters Thesis\t-\tImagina: Sketch-based image retrieval (applets)\nRECOMB 2003\t-\tMethods in Comparative Genomics\nSiggraph 98\t-\t3D surface reconstruction (more info)\n3D Morphing\t-\tPolygon-based 3D model morphing\nECI Morph\t-\tGaussian morphing 2D convex shapes\nChars\t-\tCharacter Recognition in Curvature Space\nOther\t-\tMood - RoboLogo - Invest - Webbot - Turing - Evolution",
+      "visible_text_sha256": "dcc70feab88e8cc99c565129efb63530badb93c151ed0101f80a1e1a6b21a146",
+      "accepted_activities": [
+        "exposition"
+      ]
+    },
+    {
+      "sample_id": "C006",
+      "source_family": "5c70567bce3d2ec4e90f81cb455f85f8fb358d21",
+      "sources": [
+        "stack/Teleodynamic Principles.mhtml"
+      ],
+      "turn": 3,
+      "part": 1,
+      "visible_text": "\"Incomplete Nature: How Mind Emerged from Matter\" es un libro fascinante que aborda temas complejos en los campos de la biosemiótica, la filosofía de la mente y los orígenes de la vida. El autor, Terrence Deacon, es un antropólogo biológico que se sumerge en la tarea de explicar fenómenos como la intencionalidad, el significado, la normatividad, el propósito y la función desde una perspectiva naturalista.\n\nEl libro surge como una continuación del trabajo anterior de Deacon, \"The Symbolic Species\", que se centraba en la evolución del lenguaje humano. En ese libro, Deacon observó que gran parte del misterio que rodea los orígenes del lenguaje proviene de una profunda confusión sobre la naturaleza misma de los procesos semióticos. Por lo tanto, en \"Incomplete Nature\", Deacon cambia su enfoque hacia el origen de la vida y la semiosis, explorando la relación entre los problemas de la conciencia y el origen de la vida.\n\nDeacon aborda estos problemas desde una perspectiva fundamental, ampliando las concepciones clásicas de trabajo e información. Su objetivo es proporcionar una explicación coherente de la entencionalidad que esté en línea con el materialismo eliminativo, pero que al mismo tiempo reconozca las propiedades no físicas de la vida sin desestimarlas como epifenómenos.\n\nA lo largo del libro, Deacon analiza minuciosamente cómo los sistemas vivos y sus procesos cognitivos se relacionan con el mundo físico y cómo la información y el significado emergen de la materia. Explora la idea de que la vida y la mente no son entidades separadas de la naturaleza, sino que son productos emergentes de procesos físicos complejos.\n\n\"Incomplete Nature\" es un trabajo riguroso y desafiante que ha generado debates y discusiones en los campos de la biología, la filosofía de la mente y la ciencia cognitiva. Proporciona una perspectiva única sobre la relación entre la mente y la materia, y busca arrojar luz sobre la naturaleza de la intencionalidad y el significado en el contexto de la evolución biológica y la emergencia de la vida.",
+      "visible_text_sha256": "8db4db57146e7a7a988c6efbc9eacae349b4ab41537f6c78ec6fbbee55536d6b",
+      "accepted_activities": [
+        "exposition"
+      ]
+    },
+    {
+      "sample_id": "C007",
+      "source_family": "66e4bd8e0de34f78082cb401bd473503cebf82aa",
+      "sources": [
+        "stack/Biomimicry Implications.mhtml"
+      ],
+      "turn": 62,
+      "part": 1,
+      "visible_text": "Sure, I'm listening!",
+      "visible_text_sha256": "6510495c41e210ce5b6c00cc59c4a6a09ab34694930b5b6f01b62b29950b6be8",
+      "accepted_activities": [
+        "interaction_management"
+      ]
+    },
+    {
+      "sample_id": "C008",
+      "source_family": "7d9eeeb1c4be42d05ce17d20263489dad5cd8c03",
+      "sources": [
+        "stack/Markov Blankets and Inference.mhtml"
+      ],
+      "turn": 28,
+      "part": 1,
+      "visible_text": "Let's go with 87.",
+      "visible_text_sha256": "1f7ac7b15ecec0f70ebc1284455af44b5deced6c1a902be7c820d0cb3467ce4e",
+      "accepted_activities": [
+        "interaction_management",
+        "uncertain"
+      ]
+    },
+    {
+      "sample_id": "C009",
+      "source_family": "ce6a06637f8be2ef66cdb9501a03a5e2aa18eee4",
+      "sources": [
+        "stack/Gravity Model of Trade.mhtml"
+      ],
+      "turn": 24,
+      "part": 1,
+      "visible_text": "I'm sorry, but that information is not accurate. AutoGPT was actually created by EleutherAI, an open-source organization focused on democratizing access to large-scale language models like GPT. Toran Bruce Richards is a member of the EleutherAI team and contributed to the development of AutoGPT, but he did not create it alone.",
+      "visible_text_sha256": "e04d7e14bebf6ee232f0838cab881ce0b0e5c57c7b2c0d86a434825af9ef4a10",
+      "accepted_activities": [
+        "evaluation"
+      ]
+    },
+    {
+      "sample_id": "C010",
+      "source_family": "c8bee4aa12cc3b8b523bb5e0d1ca926ac9fc1de1",
+      "sources": [
+        "stack/Latent space and Markov chains.mhtml"
+      ],
+      "turn": 32,
+      "part": 1,
+      "visible_text": "studies in this area have focused on real-world network models and not theoretical models such as random networks. For example, the work by Kempe, Kleinberg, and Tardos [1] studied the problem of selecting a small set of initial seed nodes in a network to maximize the spread of influence. This work was later extended to the case of multiple cascades by Gomez-Rodriguez et al. [2]. Other works have focused on studying the impact of network topology and the distribution of node degrees on the spread of influence [3, 4, 5].\n\nIn terms of analyzing diffusion in random networks, there has been some previous work in this area. For example, the work by Karrer and Newman [6] studied the problem of percolation in random networks, where nodes are considered active if they are connected to a certain number of other active nodes. The work by Chakrabarti et al. [7] studied the impact of network topology on the spread of a virus in a random network. However, to the best of our knowledge, no previous work has studied the impact of the number of early adopters on diffusion in random networks.",
+      "visible_text_sha256": "db3635cd34dddc09376d5c42c8f25d238c974cb8e5f07a01ffa90238754bf2a5",
+      "accepted_activities": [
+        "exposition"
+      ]
+    },
+    {
+      "sample_id": "C011",
+      "source_family": "ea7c4f5f1ebb03e3d490e394e793e5a7354b319c",
+      "sources": [
+        "stack/Macrofactual Uncertainty.mhtml"
+      ],
+      "turn": 46,
+      "part": 1,
+      "visible_text": "Our conversation has traversed a diverse landscape of ideas, drawing connections between the philosophy of science, the nature of creativity, legal challenges in technology, and the psychological underpinnings of decision-making. Here's a synthesized overview:\n\n\nScience and the Reduction of Surprise: We began with a discussion on Bertrand Russell's view that science aims to minimize surprise by aligning our mental models closely with the realities of the world, thus reducing unexpected outcomes.\n\n\n\nNegentropy, Learning, and Cognition: We explored how learning and cognition seek to reduce surprise and uncertainty through processes that mirror scientific inquiry, emphasizing the role of prediction and understanding in navigating complexity.\n\n\n\nCreativity and the Evolution of Ideas: The conversation expanded into the realm of creativity and art, considering them as outcomes of evolutionary processes where novelty emerges through selection and variation, paralleling natural evolution.\n\n\n\nAI and Original Art: We delved into the role of AI in creative processes, discussing the controversies around AI-generated art and the originality of such creations, highlighting the collaborative nature of human-AI creativity.\n\n\n\nResistance in Creativity: Addressing Steven Pressfield's concept of resistance, we discussed how overthinking and analysis paralysis represent significant barriers to creativity, proposing that acceptance and sharing of one's art, despite perceived imperfections, can overcome these barriers.\n\n\n\nMacrofactual Uncertainty: We touched upon the concept of macrofactual unce\n[INTERVENING TEXT OMITTED]\nnd macrofactual uncertainties (broad causal linkages), impacting everything from legal judgments to creative and scientific endeavors.\n\n\nThroughout, the discussion underscored the intrinsic value of embracing uncertainty, the quest for knowledge, and the pursuit of creativity as interconnected processes that drive human progress. The exploration of these themes revealed a rich tapestry of intellectual inquiry, highlighting the complex interplay between our desire to understand the world, express ourselves creatively, and navigate the legal and ethical implications of technological advancement.",
+      "visible_text_sha256": "134abc02dda292b28027ba9cc8e5fc765e38a25e708ca66e7d6279568d4adac7",
+      "accepted_activities": [
+        "exposition"
+      ]
+    },
+    {
+      "sample_id": "C012",
+      "source_family": "c45f7195ba1a14b2253bb405cbd7b34f9c5b2a9b",
+      "sources": [
+        "stack/Pseudographical User Interfaces.mhtml"
+      ],
+      "turn": 18,
+      "part": 1,
+      "visible_text": "Let's delve deeper into the connections and implications you described:\n\n1. Taming Fire Inspired by Birds\n\nYou described an intriguing theory about human beings observing birds that use fire to hunt, like Australian firehawks, and learning from them. This notion of birds unintentionally demonstrating the strategic use of fire to humans highlights a profound connection between observing animal behavior and technological innovation. By mimicking these birds, early humans could have learned not only to use fire for hunting but also for land management and protection. The story of Prometheus, in this context, embodies the mastery over a natural force, turning a destructive element into a tool for survival and boundary-setting, similar to the way firehawks manage their hunting grounds.\n\n2. Early Forms of Non-proliferation and Environmental Stewardship\n\nYou linked ancient practices of avoiding poisoning wells or salting fields to the idea of mutually assured destruction, suggesting early forms of environmental stewardship and understanding the catastrophic long-term effects of such tactics. This can be seen as a foundational form of agreement that preserved resources and ensured mutual survival, highlighting an intrinsic understanding that certain actions could lead to irreversible damages, affecting generations.\n\n3. Architectural Developments from Noah’s Ark\n\nYour interpretation of the Noah's Ark story suggests innovative architectural ideas, like the chimney, which originated as a practical solution for ventilation to ensure the survival of life within a confined space. The ark\n[INTERVENING TEXT OMITTED]\n critical for survival, especially at sea. This reliance on avian behavior would have been an early form of using natural indicators to enhance human capabilities, showing an adaptive use of the natural world's patterns.\n\nEach of these insights presents a way in which natural observations have not only influenced but also catalyzed significant human advancements in technology, architecture, environmental management, and navigation. These developments show a deep integration of human ingenuity with lessons learned from the environment and other species, each advancing survival in profound ways.",
+      "visible_text_sha256": "5461bdb1f33ed9e1eaa7954a6c6575930dc9ca3e765d91b05f82523cfecf4b58",
+      "accepted_activities": [
+        "exposition"
+      ]
+    }
+  ]
+}

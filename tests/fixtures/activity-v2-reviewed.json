@@ -1,0 +1,217 @@
+{
+  "status": "assistant_reviewed_provisional",
+  "scope": "selected_clear_development_cases",
+  "sample": "reports/categorization-sample-20261222T005406379345Z/sample.json",
+  "cases": [
+    {
+      "sample_id": "C002",
+      "source_family": "7309e5147933278bc5093ca5d5da8266fd2db1be",
+      "sources": [
+        "stack/Dynamical Intelligence Model.mhtml"
+      ],
+      "turn": 7,
+      "part": 1,
+      "visible_text": "Give an explanation of each of the topics we've discussed.",
+      "visible_text_sha256": "54b9d633facfa36bbac56c36ea0a6603415f2fe66bde27f9a9da3a5177a9d9fe",
+      "expected": {
+        "activity": "information_request",
+        "text_form": "ordinary_prose"
+      }
+    },
+    {
+      "sample_id": "C004",
+      "source_family": "4f38b151c1f7bb55375b581c46836b40b7a90cb9",
+      "sources": [
+        "stack/Autonomous Infrahumanisation.mhtml"
+      ],
+      "turn": 1,
+      "part": 1,
+      "visible_text": "What do you know about The problem of Socrates in the Twilight of the Idols?",
+      "visible_text_sha256": "3602561175f7c00998893929ecdda0b25dc2dc853541149900048bee02b1a782",
+      "expected": {
+        "activity": "information_request",
+        "text_form": "ordinary_prose"
+      }
+    },
+    {
+      "sample_id": "C006",
+      "source_family": "10c42b0f6336bd316667099db300b9d0b1aa7ece",
+      "sources": [
+        "stack/Null Convention Logic.mhtml"
+      ],
+      "turn": 31,
+      "part": 1,
+      "visible_text": "A more detailed explanation of some of the terms.",
+      "visible_text_sha256": "7eb6359b35d1892a4874265e2336a893464564138fc04382765e3ddf6567d6de",
+      "expected": {
+        "activity": "information_request",
+        "text_form": "ordinary_prose"
+      }
+    },
+    {
+      "sample_id": "C008",
+      "source_family": "6a281b2b3ce4b1d5c388952f9f3fb4058050679f",
+      "sources": [
+        "stack/Autodoxx.mhtml"
+      ],
+      "turn": 35,
+      "part": 1,
+      "visible_text": "It's a little too flattering, try to make it a bit more sardonic and tongue in cheek",
+      "visible_text_sha256": "d576828aa71c7baaf8cf127c55674752b0f5ea9a075a8d128b37bee01513a4ea",
+      "expected": {
+        "activity": "revision_request",
+        "text_form": "ordinary_prose"
+      }
+    },
+    {
+      "sample_id": "C011",
+      "source_family": "d75e64e5199ecf103ae82c25b440075c709dc6d8",
+      "sources": [
+        "stack/Space-Time Structure.mhtml"
+      ],
+      "turn": 33,
+      "part": 1,
+      "visible_text": "Null Convention Logic is a way to represent data in computer memory as either \"true\", \"false\" or an undefined state represented by \"null\". This approach can be useful when designing hardware and software systems that need to handle missing or ambiguous values. It was originally developed for programming languages like Lisp and Scheme but has since been applied to other fields.\n\nTristate Buffering refers to a technique used in digital electronics where a buffer circuit is designed to output three states instead of two: on, off and high impedance. The high impedance state allows the input signal to pass through while reducing its impact on other circuits connected to it. Tristate buffers are commonly found in displays, interfaces between different types of components, and in testing equipment.",
+      "visible_text_sha256": "7ec0b12e140748fafee5f73d5e99c22ff925a02056cd2056ab6d0f79acab21ba",
+      "expected": {
+        "activity": "exposition",
+        "text_form": "ordinary_prose"
+      }
+    },
+    {
+      "sample_id": "C018",
+      "source_family": "92657fd3bf42f936c5a4475119df461c727eeacc",
+      "sources": [
+        "stack/German Idealism and Ontology.mhtml"
+      ],
+      "turn": 23,
+      "part": 1,
+      "visible_text": "BFO 2020 Spatial Axioms\n(1) Occurs in is lower bound location\n∀ p,c1,c2 (occursIn(p,c1)\n∧ (∀ t(existsAt(p,t) ↔ existsAt(c2,t) ∧ continuantPartOf(c1,c2,t)))\n→ occursIn(p,c2))\n(2) Occurs in has domain process or process boundary and range material entity or site\n∀ a,b (occursIn(a,b)\n→ (∃ t(instanceOf(a,process,t) ∨ instanceOf(a,processBoundary,t)))\n∧ (∃ t(instanceOf(b,materialEntity,t) ∨ instanceOf(b,site,t))))\n(3) Occupies spatial region is functional on second argument\n∀ p,q,r,s(occupiesSpatialRegion(p,q,r) ∧ occupiesSpatialRegion(p,s,r) → q=s)\n(4) If a process (or process boundary) occurs in a continuant, that continuant exists at least as long as the process\ndoes\n∀ p,c(occursIn(p,c) → ∀ t(existsAt(p,t) → existsAt(c,t)))\n(5) Spatial regions don’t change what they are part of.\n∀ s,sp (∃ t(instanceOf(s,spatialRegion,t) ∧ continuantPartOf(sp,s,t))\n→ ∀ t(∃ sPrime continuantPartOf(sPrime,s,t) → continuantPartOf(sp,s,t)))\n(6) All spatial regions are part of a 3 dimensional spatial region\n∀ s,t (instanceOf(s,spatialRegion,t)\n→ ∃ s3(instanceOf(s3,threeDimensionalSpatialRegion,t) ∧ continuantPartOf(s,s3,t)))\n(7) Located in is a lower bound on second argument\n∀ p,q,r,s(locatedIn(p,q,r) ∧ continuantPartOf(q,s,r) → locatedIn(p,s,r))\n(8) Occupies spatial region is dissective on third argument, a temporal region\n∀ p,q,r,s (occupiesSpatialRegion(p,q,r) ∧ temporalPartOf(s,r)\n→ occupiesSpatialRegion(p,q,s))\n(9) If a location of b then if a is an instance of continuant fiat boundary then b is an instance of continuant fiat\nboundary\n∀ p,q,t (locationOf(p,q,t) ∧ instanceOf(p,continuantFiatBou\n[INTERVENING TEXT OMITTED]\nt, a temporal region\n∀ p,q,r,s (spatiallyProjectsOnto(p,q,r) ∧ temporalPartOf(s,r)\n→ spatiallyProjectsOnto(p,q,s))\n(21) Located in is transitive at a time\n∀ a,b,c,t,t2 (locatedIn(a,b,t) ∧ locatedIn(b,c,t2) ∧ temporalPartOf(t,t2)\n→ locatedIn(a,c,t))\n(22) Located in is time indexed and has domain: independent continuant but not spatial region and range:\nindependent continuant but not spatial region\n∀ a,b,t (locatedIn(a,b,t)\n→ instanceOf(a,independentContinuant,t) ∧ ¬instanceOf(a,spatialRegion,t)\n∧ instanceOf(b,independentContinuant,t) ∧ ¬instanceOf(b,spatialRegion,t)\n∧ instanceOf(t,temporalRegio",
+      "visible_text_sha256": "c68a61d319883c996210d7fc6518617168432fafb1a6e4ee9177ff80cc920f4b",
+      "expected": {
+        "activity": "exposition",
+        "text_form": "code_or_formal_notation"
+      }
+    },
+    {
+      "sample_id": "C019",
+      "source_family": "64c1adb6e61a85e4ab286a212401feee45b7dcd9",
+      "sources": [
+        "stack/Ontology of Space.mhtml"
+      ],
+      "turn": 202,
+      "part": 1,
+      "visible_text": "Sure, please provide me with the additional information you have.",
+      "visible_text_sha256": "4acc8b74742dc5689ae9789fe360c4e492454b77b55b6ed93e0cd7780482f95e",
+      "expected": {
+        "activity": "interaction_management",
+        "text_form": "ordinary_prose"
+      }
+    },
+    {
+      "sample_id": "C020",
+      "source_family": "c1d764c4c72d05a06bfe06a9114f9650d2a6784d",
+      "sources": [
+        "stack/Astrophysicists Reveal Dark Matter.mhtml"
+      ],
+      "turn": 50,
+      "part": 1,
+      "visible_text": "What is the Word2Vec-graph repository on GitHub?",
+      "visible_text_sha256": "2a22ea5972c8ce343eedd2da93940e2d8a047ea3dd41ea5bea27d16bdcc39788",
+      "expected": {
+        "activity": "information_request",
+        "text_form": "ordinary_prose"
+      }
+    },
+    {
+      "sample_id": "C021",
+      "source_family": "eb29463bd2611bda677118b3d00510faf41e6fc4",
+      "sources": [
+        "stack/Li Zongwu's life.mhtml"
+      ],
+      "turn": 150,
+      "part": 1,
+      "visible_text": "Sure, feel free to ask any questions or start the dialogue.",
+      "visible_text_sha256": "d822bd904ead3d52c98901854f36567c4889e6cc80a724efec304fae8ac78b4b",
+      "expected": {
+        "activity": "interaction_management",
+        "text_form": "ordinary_prose"
+      }
+    },
+    {
+      "sample_id": "C022",
+      "source_family": "3ce83f4b5fde3e2feaed808876e8914333883e5b",
+      "sources": [
+        "stack/Aphantasia Movie Request Unfound.mhtml"
+      ],
+      "turn": 462,
+      "part": 1,
+      "visible_text": "Sure, for how long would you like me to set the timer?",
+      "visible_text_sha256": "361cec6f5d5226bffc2dd8b807e0f676d9dc0ec54429b2a696bd5c5639193221",
+      "expected": {
+        "activity": "interaction_management",
+        "text_form": "ordinary_prose"
+      }
+    },
+    {
+      "sample_id": "C024",
+      "source_family": "7eebc2854545e2874a0bae10f84546576b9f100e",
+      "sources": [
+        "stack/Crafting A Sustainable Masterpiece.mhtml"
+      ],
+      "turn": 190,
+      "part": 1,
+      "visible_text": "I believe this conversation has been around 8,000 words so far.",
+      "visible_text_sha256": "ab400bdb60bf528651c02852891908078e73d876eb5ab50a7b7fc068cae00706",
+      "expected": {
+        "activity": "statement",
+        "text_form": "ordinary_prose"
+      }
+    },
+    {
+      "sample_id": "C027",
+      "source_family": "50f3db68f9e1c09f457f3c90bae73cd02b0e2da2",
+      "sources": [
+        "stack/AI Prevents Mission Sabotage.mhtml"
+      ],
+      "turn": 502,
+      "part": 1,
+      "visible_text": "Sure, here's a summary of the projects we've been working on:\n\n\nBubble Popping Language: We worked on developing a programming language called Spherepop that uses nested circles to visualize the evaluation of expressions. We started with ASCII art and later moved on to 3D spheres for better visualization.\n\n\n\nImage Captioning: We developed a deep learning model for image captioning using a combination of convolutional neural networks (CNNs) for image feature extraction and a long short-term memory (LSTM) network for generating captions. The model was trained on the COCO dataset and achieved good results.\n\n\n\nText Summarization: We explored different techniques for text summarization, including extractive and abstractive methods. We experimented with algorithms like TextRank, Latent Semantic Analysis (LSA), and Transformer-based models like BERT and GPT-2.\n\n\n\nChatbot Development: As a language model, I also helped you develop a chatbot that can answer questions, provide recommendations, and engage in natural language conversations. We used various NLP techniques like intent recognition, entity extraction, and dialog management to build the chatbot.\n\n\nLet me know if you need more information or details on any of these projects!",
+      "visible_text_sha256": "f3627ef9c04208e2934958f1dfe806d55152e400d739049f4373a37f83fcec75",
+      "expected": {
+        "activity": "exposition",
+        "text_form": "ordinary_prose"
+      }
+    },
+    {
+      "sample_id": "C028",
+      "source_family": "38a5289fd89ca8bf230b1e5a53bf956cb80026ab",
+      "sources": [
+        "stack/AI Management System Requirements.mhtml"
+      ],
+      "turn": 44,
+      "part": 1,
+      "visible_text": "The definition provided explains the concept of an \"algebraic sum\" in mathematics:\n\nAlgebraic Sum:\nAn \"algebraic sum\" refers to the result of a succession of additions and subtractions. It represents the total obtained when a series of addition and subtraction operations are performed on numbers or quantities.\n\nKey points in this definition:\n\n\nAdditions and Subtractions: An algebraic sum involves a combination of both addition and subtraction operations. It is obtained by adding and subtracting numbers or quantities in a specific sequence.\n\n\n\nSuccession of Operations: The algebraic sum results from a series of consecutive additions and subtractions performed according to a given mathematical expression or sequence.\n\n\n\nExpression: The term \"algebraic sum\" is also used to describe an expression that represents a sequence of additions and subtractions. This expression may include variables, constants, and mathematical symbols.\n\n\n\nMathematical Notation: Algebraic sums are often represented using mathematical notation, and they can be expressed in various forms, including algebraic equations and formulas.\n\n\nThe concept of an algebraic sum is important in algebra and mathematics in general, as it allows for the representation and calculation of complex mathematical expressions involving both addition and subtraction. Algebraic sums are used in solving equations, simplifying expressions, and analyzing mathematical relationships.",
+      "visible_text_sha256": "ea7811a2f8667d53c9120ecdec46f6c3dbb7196c219adab658f91b0896d201a8",
+      "expected": {
+        "activity": "exposition",
+        "text_form": "ordinary_prose"
+      }
+    },
+    {
+      "sample_id": "C030",
+      "source_family": "06f494318cbec246b5ef31a139e09ad46f878225",
+      "sources": [
+        "stack/Identity Maintenance and Management Tool.mhtml"
+      ],
+      "turn": 7,
+      "part": 1,
+      "visible_text": "Sure, here's another example of counterfoil choice:\n\nA teacher might present their students with two different options for a class project: one option is to create a traditional research paper, while the other option is to create a multimedia presentation.\n\nThe teacher wants the students to choose the traditional research paper option, and the multimedia presentation is presented as a counterfoil to show the students what not to choose.\n\nThe teacher might highlight the benefits of the traditional research paper option, such as the opportunity to practice writing and research skills, while emphasizing the potential drawbacks of the multimedia presentation option, such as the need for additional technology or equipment.\n\nThis can be an effective way for the teacher to guide the students towards the preferred choice while still giving them the opportunity to make their own decisions.",
+      "visible_text_sha256": "63832e415427e7d37520a15a2304ec6626bdc7be2738b520fdf36bd928f5db86",
+      "expected": {
+        "activity": "exposition",
+        "text_form": "ordinary_prose"
+      }
+    }
+  ]
+}
