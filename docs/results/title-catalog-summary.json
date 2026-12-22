@@ -1,0 +1,24 @@
+{
+  "source_revision": "f88585d036bc3ca5d7ed46a280d98777fc536cc2",
+  "input_catalog": "derived/archive-catalog-20261222T000811765484Z/catalog.jsonl",
+  "input_catalog_sha256": "15b252ca26cede1c4f92e2477bac8259bf7d5d6d365df7c75dd726c44d5b435d",
+  "source_paths": 1099,
+  "distinct_blobs": 1095,
+  "dated_paths": 1080,
+  "record_kinds": {
+    "conversation_candidate": 1087,
+    "flattened_conversation_text": 1,
+    "generated_course_page": 1,
+    "activity_export_candidate": 1,
+    "navigation_candidate": 1,
+    "terminal_model_session": 1,
+    "mixed_text_document": 1,
+    "unlabelled_model_transcript": 1,
+    "composite_index_and_fragments": 1,
+    "license": 1,
+    "notebook_and_model_transcript": 1,
+    "topic_list": 1,
+    "empty_source": 1
+  },
+  "ordering": "recorded_local_datetime; undated_last"
+}
