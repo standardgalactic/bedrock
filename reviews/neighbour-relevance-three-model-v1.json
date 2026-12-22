@@ -1,0 +1,98 @@
+{
+  "reviewer": "assistant",
+  "status": "provisional",
+  "scope": "full_passage_relevance_not_factual_accuracy",
+  "packet_sha256": "f02f752c5aa6abf07aba15a3c652abf6c8ec87e1b544aae7ee2de3e44d76bc3d",
+  "previous_review": "reviews/neighbour-relevance-v2.json",
+  "ratings": [
+    {
+      "case": 1,
+      "rationales": {
+        "A": "Exact query–candidate pair; inherited previous rating.",
+        "B": "Exact query–candidate pair; inherited previous rating.",
+        "C": "Mechanical display lacks a substantive dinosaur-robot connection."
+      },
+      "A": 1,
+      "B": 1,
+      "C": 0
+    },
+    {
+      "case": 2,
+      "rationales": {
+        "A": "Exact query–candidate pair; inherited previous rating.",
+        "B": "Exact query–candidate pair; inherited previous rating.",
+        "C": "Exact query–candidate pair; inherited previous rating."
+      },
+      "A": 1,
+      "B": 1,
+      "C": 1
+    },
+    {
+      "case": 3,
+      "rationales": {
+        "A": "Exact query–candidate pair; inherited previous rating.",
+        "B": "Exact query–candidate pair; inherited previous rating.",
+        "C": "Exact query–candidate pair; inherited previous rating."
+      },
+      "A": 1,
+      "B": 1,
+      "C": 0
+    },
+    {
+      "case": 4,
+      "rationales": {
+        "A": "Exact query–candidate pair; inherited previous rating.",
+        "B": "Query fragment does not establish a clear subject.",
+        "C": "Exact query–candidate pair; inherited previous rating."
+      },
+      "A": "uncertain",
+      "B": "uncertain",
+      "C": "uncertain"
+    },
+    {
+      "case": 5,
+      "rationales": {
+        "A": "Exact query–candidate pair; inherited previous rating.",
+        "B": "Exact query–candidate pair; inherited previous rating.",
+        "C": "Exact query–candidate pair; inherited previous rating."
+      },
+      "A": 1,
+      "B": 1,
+      "C": 1
+    },
+    {
+      "case": 6,
+      "rationales": {
+        "A": "Different film named without a supported plot connection.",
+        "B": "Exact query–candidate pair; inherited previous rating.",
+        "C": "Exact query–candidate pair; inherited previous rating."
+      },
+      "A": 0,
+      "B": 0,
+      "C": 0
+    },
+    {
+      "case": 7,
+      "rationales": {
+        "A": "Exact query–candidate pair; inherited previous rating.",
+        "B": "Exact query–candidate pair; inherited previous rating.",
+        "C": "Exact query–candidate pair; inherited previous rating."
+      },
+      "A": 2,
+      "B": 2,
+      "C": 2
+    },
+    {
+      "case": 8,
+      "rationales": {
+        "A": "Exact query–candidate pair; inherited previous rating.",
+        "B": "Exact query–candidate pair; inherited previous rating.",
+        "C": "Exact query–candidate pair; inherited previous rating."
+      },
+      "A": 2,
+      "B": 2,
+      "C": 2
+    }
+  ],
+  "limitation": "Same eight development queries; earlier passages were recognizable. Ratings do not establish corpus-wide accuracy."
+}
